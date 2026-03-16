@@ -201,11 +201,8 @@ pre[class*="language-"] {
 }
 
 @layer base {
-  * {
-    @apply border-border;
-  }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-gray-900 text-white;
   }
 }
 /* Add these classes to adjust the grid colors in the top-left and bottom-right */

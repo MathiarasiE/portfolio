@@ -1,11 +1,9 @@
-import { useState, useEffect } from "react";
-import Prism from "prismjs";
-import "prismjs/components/prism-javascript";
-import "@/assets/css/tomorrow.css";
+import { useEffect } from "react";
 import Meteors from "@/components/ui/meteors";
 import PortfolioPage from "@/pages/About/About";
 import SparklesText from "@/components/ui/sparkles-text";
 import { FlipWords } from "@/components/ui/flip-words";
+import heroImage from "@/assets/images/mathi.png";
 
 // Grid Background - Replacing the HexagonBackground
 const GridBackground = () => {
@@ -42,38 +40,13 @@ const GridBackground = () => {
 
 export default function Hero() {
   const words = [
-    "Full-Stack Developer & UI/UX Enthusiast",
-    "JavaScript Developer & Creator of Olova.js",
-    "Learning MARN Stack",
-    "Linux & GitHub for DevOps Enthusiast",
+    "Computer Science and Business Systems Engineering Student",
+    "AWS Cloud Practitioner",
+    "Machine Learning Enthusiast",
+    "Cyber Security enthusiast",
   ];
 
-  const [code] = useState(`
-const profile = {
-    name: 'Nazmul Hossain',
-    title: 'Full-Stack Developer | Cloud Enthusiast | Problem Solver',
-    skills: [
-        'React', 'NextJS', 'Redux', 'Express',
-        'MySQL', 'MongoDB', 'Docker', 'AWS', 'TypeScript',
-        'GraphQL', 'Git', 'Linux', 'Discord Development'
-    ],
-    hardWorker: true,
-    quickLearner: true,
-    problemSolver: true,
-    yearsOfExperience: 4, 
-    hireable: function() {
-        return (
-            this.hardWorker &&
-            this.problemSolver &&
-            this.skills.length >= 5 &&
-            this.yearsOfExperience >= 3
-        );
-    }
-};
-  `);
-
   useEffect(() => {
-    Prism.highlightAll();
 
     // Add CSS animation for grid and dots
     const style = document.createElement("style");
@@ -131,7 +104,7 @@ const profile = {
       document.head.removeChild(style);
       window.removeEventListener("resize", checkResolution);
     };
-  }, [code]);
+  }, []);
 
   return (
     <>
@@ -190,7 +163,7 @@ const profile = {
                     I&apos;m
                     <span className="typing-effect gradient-text">
                       {" "}
-                      Nazmul Hossain
+                      Mathiarasi E
                     </span>
                   </span>
                 </h1>
@@ -208,19 +181,13 @@ const profile = {
                 </span>
               </div>
 
-              {/* Description */}
-              <div className="relative mb-8 sm:mb-12 max-w-xl">
-                <p className="text-base sm:text-xl text-gray-300/90 leading-relaxed">
-                  JavaScript lover 🚀 | OlovaJS creator 🔧 | Crafting frameworks
-                  and coding the future 💻✨
-                </p>
-              </div>
+            
 
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 animate__animated animate__fadeInUp animate__delay-2s">
                 {/* View Projects Button */}
                 <a
-                  href="https://github.com/seraprogrammer"
+                  href="https://github.com/MathiarasiE"
                   className="group relative inline-flex items-center justify-center gap-3 bg-gradient-to-r from-blue-500 to-teal-400 p-0.5 rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-[0_0_2rem_-0.5rem_#60A5FA]"
                 >
                   <span className="block w-full px-6 sm:px-8 py-3 sm:py-4 rounded-[11px] bg-gray-900 transition-all duration-300 group-hover:bg-gradient-to-r group-hover:from-blue-500 group-hover:to-teal-400">
@@ -264,23 +231,15 @@ const profile = {
               </div>
             </div>
 
-            {/* Right column - Code window */}
-            <div className="w-full lg:w-1/2 animate__animated animate__fadeInDown animate__delay-0.1s">
-              <div className="gradient-border">
-                <div className="code-window bg-[#091121]">
-                  <div className="window-header">
-                    <div className="window-dot bg-red-500"></div>
-                    <div className="window-dot bg-yellow-500"></div>
-                    <div className="window-dot bg-green-500"></div>
-                    <span className="ml-2 text-sm text-gray-400 flex items-center gap-2">
-                      <i className="fas fa-code"></i>
-                      developer.js
-                    </span>
-                  </div>
-                  <pre className="language-javascript">
-                    <code className="language-javascript">{code}</code>
-                  </pre>
-                </div>
+            {/* Right column - Photo */}
+            <div className="w-full lg:w-1/2 flex justify-center items-center animate__animated animate__fadeInRight animate__delay-0.5s">
+              <div className="relative group">
+                <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 via-teal-400 to-purple-500 rounded-full blur-lg opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-pulse"></div>
+                <img
+                  src={heroImage}
+                  alt="Mathiarasi E"
+                  className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full object-cover border-4 border-gray-800 shadow-2xl transform transition-all duration-500 group-hover:scale-105 group-hover:rotate-3"
+                />
               </div>
             </div>
           </div>
@@ -288,11 +247,11 @@ const profile = {
 
         {/* Scroll indicator */}
         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce flex flex-col items-center gap-2">
-          <span className="text-gray-400 text-sm flex items-center gap-2">
+          <span className="text-gray-400 text-xl md:text-2xl flex items-center gap-2">
             <i className="fas fa-mouse text-blue-400"></i>
             About me
           </span>
-          <i className="fas fa-chevron-down text-blue-400 text-xl"></i>
+          <i className="fas fa-chevron-down text-blue-400 text-2xl"></i>
         </div>
         <PortfolioPage />
       </main>

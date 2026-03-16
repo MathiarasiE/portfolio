@@ -54,28 +54,20 @@ const ExperienceCard = ({
 const ExperienceSection = () => {
   const experiences = [
     {
-      icon: Network,
-      title: "WordPress Developer",
-      company: "Fiverr",
-      period: "2019 - 2020",
-      description:
-        "Worked on developing and customizing WordPress websites for clients globally.",
-    },
-    {
-      icon: Layers,
-      title: "Junior Frontend Developer",
-      company: "Sera Programmer",
-      period: "2021 - 2023",
-      description:
-        "Assisted in building and optimizing user interfaces with a focus on responsive and interactive designs.",
-    },
-    {
       icon: Code2,
-      title: "JavaScript Developer",
-      company: "OlovJS (Sera Programmer)",
-      period: "2023 - Present",
+      title: "Research & Development Intern",
+      company: "iGradAI Labs",
+      period: "Sep 2025 – Nov 2025",
       description:
-        "Contributed to developing JavaScript libraries and enhancing framework functionalities.",
+        "Built a real-time cricket scoring mobile app using Expo with centralized match state management (React Context API). Developed a Deep Learning-based umpire signal detection system using pose estimation.",
+    },
+    {
+      icon: Network,
+      title: "Cybersecurity Virtual Intern",
+      company: "Palo Alto Networks",
+      period: "Apr 2025 – Jun 2025",
+      description:
+        "Understood core cybersecurity concepts including threat modeling, vulnerability assessment, and incident response. Learned about firewall architecture and network security principles using Palo Alto Networks technologies.",
     },
   ];
 
@@ -109,17 +101,17 @@ const ExperienceSection = () => {
           <div className="flex flex-col items-center space-y-8 mb-20">
             <div className="relative">
               <h2 className="text-5xl md:text-7xl font-black text-transparent bg-gradient-to-r from-teal-400 to-blue-500 bg-clip-text text-center">
-                Professional Journey
+                Internship Journey
               </h2>
               <div className="absolute inset-0 -z-10 bg-gradient-to-r from-cyan-500/20 to-purple-500/20 blur-3xl rounded-full" />
             </div>
             <p className="text-lg md:text-xl text-gray-400 font-medium tracking-wide text-center max-w-2xl">
-              "Transforming ideas into digital reality, one project at a time"
+              "Gaining hands-on experience in AI, ML, and Cybersecurity"
             </p>
           </div>
 
           {/* Experience grid with improved layout */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
             {experiences.map((exp, index) => (
               <ExperienceCard key={index} {...exp} />
             ))}

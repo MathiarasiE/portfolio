@@ -15,24 +15,24 @@ const EducationSection = () => {
 
   const educationData = [
     {
-      degree: "Secondary School Certificate (SSC)",
-      school: "Natore Textile Institute",
-      mascot: "📘",
-      year: "2019-2021",
-      achievements: ["GPA: 4.89", "Subject: Science"],
-      skills: ["Mathematics", "Physics", "Chemistry", "Biology"],
+      degree: "B.Tech – Computer Science and Business Systems",
+      school: "K.S.Rangasamy College of Technology",
+      mascot: "🎓",
+      year: "2023 – Present",
+      achievements: ["CGPA: 9.14 (up to 5th semester)"],
+      skills: ["Machine Learning", "NLP", "Python", "Data Analysis"],
       description:
-        "Focused on core science subjects with emphasis on practical laboratory work and scientific research methodologies.",
+        "Pursuing B.Tech in Computer Science and Business Systems with focus on Machine Learning, NLP, and Data Science.",
     },
     {
-      degree: "Higher Secondary Certificate (HSC)",
-      school: "Dottopara Model Degree College",
+      degree: "Higher Secondary Education (12th Grade)",
+      school: "Aurobindo Vidhyalaya Senior Secondary School",
       mascot: "📗",
-      year: "2021-2023",
-      achievements: ["GPA: 4.25", "Subject: Arts"],
-      skills: ["Literature", "Social Studies", "Economics", "History"],
+      year: "2022 – 2023",
+      achievements: ["Percentage: 83.6%", "Engineering Cutoff: 150.5"],
+      skills: ["Mathematics", "Physics", "Chemistry", "Computer Science"],
       description:
-        "Developed strong analytical and critical thinking skills through comprehensive study of humanities and social sciences.",
+        "Completed higher secondary education with strong foundation in science and mathematics.",
     },
   ];
 
@@ -78,8 +78,7 @@ const EducationSection = () => {
             Educational Journey
           </h2>
           <p className="text-gray-300 max-w-2xl mx-auto text-lg">
-            Discover how academic excellence shapes innovative thinking and
-            professional growth.
+            Building a strong foundation in Computer Science and Machine Learning through academic excellence.
           </p>
         </motion.div>
 

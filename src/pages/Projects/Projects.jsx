@@ -5,44 +5,44 @@ import PropTypes from "prop-types";
 
 const projects = [
   {
-    title: "Olova! A Lightweight JavaScript Library",
+    title: "TRAIT Buddy – Voice-Enabled Smart Hardware Assistant",
     description:
-      "A lightweight JavaScript library for creating beautiful, responsive UI components.",
+      "Designed and developed a voice-enabled hardware assistant using Raspberry Pi with offline speech recognition and text-to-speech processing, along with a PostgreSQL-based local system for presence tracking and team coordination. Integrated WhatsApp automation features to provide real-time status responses and task updates for efficient communication",
     src: "rock.jpg",
-    link: "https://i.postimg.cc/DwgWTfP0/Annotation-2025-03-19-113338.png",
+    link: "/src/assets/images/TRAIT.png",
     color: "#5196fd",
-    githubLink: "https://github.com/olovajs/olova",
-    liveLink: "https://olova.js.org/",
+    githubLink: "https://github.com/mathiarasiE",
+    liveLink: "#",
   },
   {
-    title: "A sleek portfolio built with React and Tailwind CSS ",
+    title: "Sign Language Recognition using Video Transformers",
     description:
-      "A sleek portfolio built with React and Tailwind CSS to showcase your skills, projects, and experience in a modern design.",
+      "Developed a deep learning system for sign language recognition using Video Transformers (ViViT) with advanced video-based feature extraction techniques. Applied self-supervised pretraining to effectively learn motion representations before fine-tuning on labeled gesture datasets. Implemented temporal modeling to accurately capture sequential hand and body movements in sign language videos.",
     src: "tree.jpg",
-    link: "https://i.postimg.cc/J75CKyrs/Annotation-2025-04-01-203959.png",
+    link: "/src/assets/images/Sign.png",
     color: "#8f89ff",
-    githubLink: "https://github.com/seraprogrammer/portfolio",
-    liveLink: "https://codervai.vercel.app",
+    githubLink: "https://github.com/mathiarasiE",
+    liveLink: "#",
   },
   {
-    title: "🚀 CodeWhisperer",
+    title: "AI-Based Cricket Scoring & Match Management Mobile App",
     description:
-      "🚀 CodeWhisperer A powerful online code editor built with React and Tailwind CSS. Featuring real-time code execution, syntax highlighting, multi-language support, and a sleek UI. Start coding instantly! 💻✨",
+      "Built a real-time cricket match scoring mobile application using Expo and Expo Router with a structured, guided screen-based flow for smooth user experience. Designed centralized match state management using the React Context API (MatchContext) to efficiently handle game data across components. Implemented live scoring features including innings switching, player statistics tracking, and automated winner summary generation.",
     src: "water.jpg",
-    link: "https://i.postimg.cc/J4jPVFY0/Annotation-2025-04-01-204723.png",
-    color: "#fff",
-    githubLink: "https://github.com/seraprogrammer/codewhisperer",
-    liveLink: "https://codewhisperer.vercel.app/",
+    link: "/src/assets/images/Cricket.jpeg",
+    color: "#10b981",
+    githubLink: "https://github.com/mathiarasi",
+    liveLink: "#",
   },
   {
-    title: "CodeKori 🔥",
+    title: "AdRush – AI-Powered Digital Marketing Platform ",
     description:
-      "CodeKori is a powerful online code editor built with React and Tailwind CSS. Featuring real-time code execution, syntax highlighting, multi-language support, and a sleek UI. Start coding instantly! 💻✨",
-    src: "house.jpg",
-    link: "https://i.postimg.cc/cHQr4fpR/Annotation-2025-04-01-205350.png",
-    color: "#ed649e",
-    githubLink: "https://github.com/seraprogrammer/CodeKori",
-    liveLink: "https://codekori.js.org",
+      "Developed a full-stack AI-powered web application using React (TypeScript) and Flask to create and manage digital marketing campaign content through a centralized dashboard. Integrated Ollama, Google Gemini, and Hugging Face Transformers for ad and SEO generation, HTML email creation, sentiment analysis, and image inference.",
+    src: "water.jpg",
+    link: "/src/assets/images/Adrush.png",
+    color: "#10b981",
+    githubLink: "https://github.com/mathiarasi",
+    liveLink: "#",
   },
 ];
 
